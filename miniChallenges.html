@@ -9,18 +9,19 @@
 
 <body>
 </body>
-<!--Find the Maximum: Write a function
- findMax(arr) that takes an array
- of numbers and returns the biggest number. -->
+<!--Find the Maximum: Write a function findMax(arr)
+ that takes 
+an array of numbers and returns the biggest number. -->
 
 <script>
-  function reverseString(str) {
+  const numbers = [1, 4 , 100, 250,400 , 400,480,21,78]
 
-    const reversed = str.split("").reverse().join("")
-    console.log(str)
-    console.log(reversed)
+  function findMax(arr){
+
+    console.log(Math.max(...numbers))
+    
   }
-  reverseString("paulino")
+  findMax(numbers)
 </script>
 
 </html>
