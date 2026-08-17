@@ -9,19 +9,25 @@
 
 <body>
 </body>
-<!--Find the Maximum: Write a function findMax(arr)
- that takes 
-an array of numbers and returns the biggest number. -->
+<!--DESAFIO: Cria uma função que recebe 
+um array de nomes e retorna só
+ os nomes com mais de 4 letras -->
 
 <script>
-  const numbers = [1, 4 , 100, 250,400 , 400,480,21,78]
+  const nomes = ["Nelson","Braulio","Maria","Ben","Ricardo","Ana", "Joao", "Pedro", "Lu"]
 
-  function findMax(arr){
+  function moreThan4Letters(arr){
 
-    console.log(Math.max(...numbers))
-    
+    nomes.forEach(nome => {
+      if(nome.length >= 4 ){
+        console.log(nome)
+      }else{
+        console.log(`O nome ${nome} não tem pelo menos 4 LETRAS, Tem ${nome.length} LETRAS`)
+      }
+      
+    });
   }
-  findMax(numbers)
+  moreThan4Letters(nomes)
 </script>
 
 </html>
